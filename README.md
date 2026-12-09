@@ -1,7 +1,7 @@
 <a href="https://freire.ucielbustamante.com"><img src="assets/portada.svg" width="100%" alt="Una terminal muestra git log con varias ramas; la selección baja hasta la rama beta (v0.9), se aprieta Enter y la pantalla se apaga como un televisor viejo. Arranca un juego: GUS-DEV escrito con caracteres ASCII y queda en el menú de cargar partida."></a>
 <p align="right"><sub><a href="https://github.com/Guss-dev-py">↻ nueva partida</a></sub></p>
 
-Soy Augusto, Gus. Estudio Ingeniería en Informática en la UNPAZ y me gusta entender cómo funcionan las cosas por dentro, hasta que una idea termina siendo algo que alguien usa.
+Soy Augusto. Estudio Ingeniería en Informática en la UNPAZ y me gusta entender cómo funcionan las cosas por dentro, hasta que una idea termina siendo algo que alguien usa.
 
 Eso ya me pasó unas cuantas veces. Hice el e-commerce de [LV Nutrition](https://www.lvnutrition.store), que terminé en julio de 2026 y sigue en producción con 69 productos y los pedidos entrando por WhatsApp. Armé una app de gastos que usan a diario cinco personas de mi familia, y mi [portfolio](https://freire.ucielbustamante.com) tiene su propia API, más de 140 tests y corre en Docker. Además, con tres compañeros armamos UNYK, donde hacemos software a medida.
 
