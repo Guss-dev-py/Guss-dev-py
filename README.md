@@ -1,68 +1,37 @@
-# 👋 Hi, I'm Augusto Freire
+<a href="https://freire.ucielbustamante.com"><img src="assets/portada.svg" width="100%" alt="Una terminal muestra git log con varias ramas; la selección baja hasta la rama beta (v0.9), se aprieta Enter y la pantalla se apaga como un televisor viejo. Arranca un juego: GUS-DEV escrito con caracteres ASCII y queda en el menú de cargar partida."></a>
+<p align="right"><sub><a href="https://github.com/Guss-dev-py">↻ nueva partida</a></sub></p>
 
-<!-- 🖼️ You can add a banner or GIF here -->
+Soy Augusto, Gus. Estudio Ingeniería en Informática en la UNPAZ y me gusta entender cómo funcionan las cosas por dentro, hasta que una idea termina siendo algo que alguien usa.
 
-<!-- Example: ![banner](YOUR_IMAGE_OR_GIF_LINK) -->
+Eso ya me pasó unas cuantas veces. Hice el e-commerce de [LV Nutrition](https://www.lvnutrition.store), que terminé en julio de 2026 y sigue en producción con 69 productos y los pedidos entrando por WhatsApp. Armé una app de gastos que usan a diario cinco personas de mi familia, y mi [portfolio](https://freire.ucielbustamante.com) tiene su propia API, más de 140 tests y corre en Docker. Además, con tres compañeros armamos UNYK, donde hacemos software a medida.
 
----
+También terminé el bootcamp Full Stack del ITBA, con certificado. Lo cerramos con [una tienda de muebles](https://github.com/B3RZVS/MuebleriaHnosJota_FullStack) hecha en equipo con Scrum: sprints, issues y pull requests que se revisaban antes de entrar a main.
 
-## 🚀 About Me
+Ahora busco mi primer trabajo en IT como desarrollador junior. Si tenés algo, escribime.
 
-I'm Augusto Freire, a FullStack Developer in training at the National University of José C. Paz (UNPAZ), with a focus on Data Analysis.
+<table>
+<tr>
+<td valign="top" width="50%">
 
-I am committed to continuous learning, constantly working on improving both my technical skills and my ability to collaborate effectively in team environments.
+**En qué ando**
 
-I stand out for my assertive communication, adaptability, and strong drive for professional growth.
+- **UNYK**, software a medida para empresas, con el equipo
+- **AnatoUNPAZ**, un juego en Godot para estudiar anatomía desde el celular
+- **glifo**, por gusto: mi escritorio dibujado con caracteres, en Rust
 
----
+</td>
+<td valign="top" width="50%">
 
-## 🧠 Technical Skills
+**Con qué**
 
-<!-- 🖼️ You can add a tech-related GIF or image here -->
+TypeScript, React y Next.js de un lado; Node, Express y PostgreSQL del otro. Docker y Linux para que todo eso corra en algún lado, y Vitest para dormir tranquilo. Inglés B1, y la documentación en inglés la leo sin drama.
 
-<!-- Example: ![tech](YOUR_IMAGE_OR_GIF_LINK) -->
+</td>
+</tr>
+</table>
 
-* PostgreSQL
-* Express.js
-* React
-* Node.js
-* Python
-* Django
-* Linux
-* API Development
-
----
-
-## 📂 Projects
-
-Currently, I am building my personal portfolio, where I will showcase projects focused on:
-
-* FullStack applications
-* Backend and API development
-* Data analysis
-
-<!-- 🖼️ You can add future project previews or GIFs here -->
-
-<!-- Example: ![project-preview](YOUR_IMAGE_OR_GIF_LINK) -->
-
----
-
-## 📫 Contact
-
-* 💼 LinkedIn: https://www.linkedin.com/in/augusto-freire-09424727a
-* 📧 Email: [augustofreire02@gmail.com](mailto:augustofreire02@gmail.com)
-
----
-
-## ⚡ Always Improving
-
-Currently focused on strengthening my knowledge in fullstack development, databases, and application architecture, aiming to build scalable and efficient solutions.
-
-<!-- 🖼️ You can close with a motivational or tech GIF -->
-
-<!-- Example: ![closing-gif](YOUR_IMAGE_OR_GIF_LINK) -->
-
-
-<!-- 🖼️ Podés cerrar con un GIF motivacional o tecnológico -->
-
-<!-- Ejemplo: ![closing-gif](LINK_IMAGEN_O_GIF) -->
+<p align="center"><sub>
+<a href="https://freire.ucielbustamante.com">freire.ucielbustamante.com</a> ·
+<a href="https://www.linkedin.com/in/augusto-freire-web">LinkedIn</a> ·
+<a href="mailto:augustofreire02@gmail.com">augustofreire02@gmail.com</a>
+</sub></p>
